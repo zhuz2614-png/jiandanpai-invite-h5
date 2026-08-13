@@ -329,7 +329,7 @@ async function handlePrimaryAction() {
       return;
     }
     setSignupExpanded(true);
-    await handleSendCode();
+    elements.codeButton.focus({ preventScroll: true });
     return;
   }
   elements.form.requestSubmit();
@@ -592,6 +592,11 @@ function initPolicies() {
 function initFormInteractions() {
   elements.phoneInput.addEventListener('input', () => {
     elements.phoneInput.value = onlyDigits(elements.phoneInput.value, 11);
+    if (elements.phoneInput.value.length > 0 && !state.signupExpanded) {
+      setSignupExpanded(true);
+    } else if (elements.phoneInput.value.length === 0 && state.signupExpanded && !state.codeSent) {
+      setSignupExpanded(false);
+    }
     if (state.codeSent && elements.phoneInput.value !== state.codeSentTo) resetCodeState();
     elements.clearPhone.hidden = elements.phoneInput.value.length === 0;
     if (document.getElementById('phoneError').textContent) setFieldError('phone');
@@ -604,6 +609,7 @@ function initFormInteractions() {
     if (state.codeSent || state.countdownTimer) resetCodeState();
     elements.phoneInput.value = '';
     elements.clearPhone.hidden = true;
+    setSignupExpanded(false);
     elements.phoneInput.focus();
     setFieldError('phone');
   });
