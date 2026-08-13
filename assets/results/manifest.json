@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "generatedBy": "tools/process_results.py",
+  "source": {
+    "path": "assets/results/creator-achievements-source.png",
+    "format": "PNG",
+    "width": 1391,
+    "height": 745,
+    "fileSize": 953972,
+    "sha256": "05cf894ff0f5fc4e80358c3d8a51c8d300f697c6fa29763413892e227c95671c"
+  },
+  "cropRule": {
+    "layout": "8x2",
+    "separatorBlueRowsInclusive": [
+      359,
+      389
+    ],
+    "excludedRowsInclusive": [
+      359,
+      390
+    ],
+    "topYRange": [
+      0,
+      359
+    ],
+    "bottomYRange": [
+      391,
+      745
+    ],
+    "topXBoundaries": [
+      0,
+      168,
+      338,
+      508,
+      678,
+      848,
+      1019,
+      1189,
+      1391
+    ],
+    "bottomXBoundaries": [
+      0,
+      167,
+      338,
+      508,
+      678,
+      849,
+      1019,
+      1191,
+      1391
+    ]
+  },
+  "encoding": {
+    "format": "WebP",
+    "quality": 92,
+    "method": 6,
+    "resized": false
+  },
+  "cardCount": 16,
+  "totalCardBytes": 157346,
+  "cards": [
+    {
+      "id": "creator-01",
+      "row": "top",
+      "column": 1,
+      "path": "cards/creator-01.webp",
+      "cropBox": [
+        0,
+        0,
+        168,
+        359
+      ],
+      "width": 168,
+      "height": 359,
+      "fileSize": 10530,
+      "sha256": "055acd2f4448425bf613bcc1bbc7acced45f43707daa9fdf28ef31141a76766e"
+    },
+    {
+      "id": "creator-02",
+      "row": "top",
+      "column": 2,
+      "path": "cards/creator-02.webp",
+      "cropBox": [
+        168,
+        0,
+        338,
+        359
+      ],
+      "width": 170,
+      "height": 359,
+      "fileSize": 9774,
+      "sha256": "231fcf2b4a8ff01d021e67325b8132491a2d333089fd65cea56c72f241de4a2e"
+    },
+    {
+      "id": "creator-03",
+      "row": "top",
+      "column": 3,
+      "path": "cards/creator-03.webp",
+      "cropBox": [
+        338,
+        0,
+        508,
+        359
+      ],
+      "width": 170,
+      "height": 359,
+      "fileSize": 9892,
+      "sha256": "4aa41631ffc083fbeea81ceb116099d13d6dbc16ca50d098dbd60abc8d8b8513"
+    },
+    {
+      "id": "creator-04",
+      "row": "top",
+      "column": 4,
+      "path": "cards/creator-04.webp",
+      "cropBox": [
+        508,
+        0,
+        678,
+        359
+      ],
+      "width": 170,
+      "height": 359,
+      "fileSize": 10664,
+      "sha256": "2965e1d9356f30f4166b5936048470b5b508228dac234a39191ae6e46d2893be"
+    },
+    {
+      "id": "creator-05",
+      "row": "top",
+      "column": 5,
+      "path": "cards/creator-05.webp",
+      "cropBox": [
+        678,
+        0,
+        848,
+        359
+      ],
+      "width": 170,
+      "height": 359,
+      "fileSize": 9858,
+      "sha256": "84f025727e8a7a481625459d25026f0b79abd462e73f1e248d8bf7aea4e9372e"
+    },
+    {
+      "id": "creator-06",
+      "row": "top",
+      "column": 6,
+      "path": "cards/creator-06.webp",
+      "cropBox": [
+        848,
+        0,
+        1019,
+        359
+      ],
+      "width": 171,
+      "height": 359,
+      "fileSize": 9780,
+      "sha256": "6700b4f593a1aea4014d0665f1bb4849989bcc380a7075563e53cc3432d89e5f"
+    },
+    {
+      "id": "creator-07",
+      "row": "top",
+      "column": 7,
+      "path": "cards/creator-07.webp",
+      "cropBox": [
+        1019,
+        0,
+        1189,
+        359
+      ],
+      "width": 170,
+      "height": 359,
+      "fileSize": 9906,
+      "sha256": "8e29046cb78fe199e546591d53a6e6598246ce86903c12dec500269e866e36cf"
+    },
+    {
+      "id": "creator-08",
+      "row": "top",
+      "column": 8,
+      "path": "cards/creator-08.webp",
+      "cropBox": [
+        1189,
+        0,
+        1391,
+        359
+      ],
+      "width": 202,
+      "height": 359,
+      "fileSize": 10782,
+      "sha256": "cc3da4d2ba0fe4d427a36b2a5a90afeb933eb56dfe0da3b44e7c4d26076b8683"
+    },
+    {
+      "id": "creator-09",
+      "row": "bottom",
+      "column": 1,
+      "path": "cards/creator-09.webp",
+      "cropBox": [
+        0,
+        391,
+        167,
+        745
+      ],
+      "width": 167,
+      "height": 354,
+      "fileSize": 9380,
+      "sha256": "b1796355250f72815f9441eec72fb648a9fb1248546e6ef5e50f8bd3cb0225b8"
+    },
+    {
+      "id": "creator-10",
+      "row": "bottom",
+      "column": 2,
+      "path": "cards/creator-10.webp",
+      "cropBox": [
+        167,
+        391,
+        338,
+        745
+      ],
+      "width": 171,
+      "height": 354,
+      "fileSize": 9372,
+      "sha256": "13f5400ed685086cb1ad645b5ce818298af7a5c464cc41f35de46a450fc33ded"
+    },
+    {
+      "id": "creator-11",
+      "row": "bottom",
+      "column": 3,
+      "path": "cards/creator-11.webp",
+      "cropBox": [
+        338,
+        391,
+        508,
+        745
+      ],
+      "width": 170,
+      "height": 354,
+      "fileSize": 9112,
+      "sha256": "cff0a2d739460454e0f18209d6d25204b4797b524c3aa9ceeff4d3836d9202ca"
+    },
+    {
+      "id": "creator-12",
+      "row": "bottom",
+      "column": 4,
+      "path": "cards/creator-12.webp",
+      "cropBox": [
+        508,
+        391,
+        678,
+        745
+      ],
+      "width": 170,
+      "height": 354,
+      "fileSize": 10172,
+      "sha256": "753040587d79c2a519341d1946da73949594f79fa77631b3ae99339992a8df12"
+    },
+    {
+      "id": "creator-13",
+      "row": "bottom",
+      "column": 5,
+      "path": "cards/creator-13.webp",
+      "cropBox": [
+        678,
+        391,
+        849,
+        745
+      ],
+      "width": 171,
+      "height": 354,
+      "fileSize": 9660,
+      "sha256": "6d33524398654b407ea80f60f3538097ddcd67d69f75f2965f8e474b94e6323d"
+    },
+    {
+      "id": "creator-14",
+      "row": "bottom",
+      "column": 6,
+      "path": "cards/creator-14.webp",
+      "cropBox": [
+        849,
+        391,
+        1019,
+        745
+      ],
+      "width": 170,
+      "height": 354,
+      "fileSize": 9516,
+      "sha256": "dfb82583de077425a0dcb623d61c76fcfc98b1f41abbc2b459f09a6bdacf6642"
+    },
+    {
+      "id": "creator-15",
+      "row": "bottom",
+      "column": 7,
+      "path": "cards/creator-15.webp",
+      "cropBox": [
+        1019,
+        391,
+        1191,
+        745
+      ],
+      "width": 172,
+      "height": 354,
+      "fileSize": 9500,
+      "sha256": "1ba21902e0dd627c09093906ea4273488cff868ef5e8f9e8428042bb6a4cb05f"
+    },
+    {
+      "id": "creator-16",
+      "row": "bottom",
+      "column": 8,
+      "path": "cards/creator-16.webp",
+      "cropBox": [
+        1191,
+        391,
+        1391,
+        745
+      ],
+      "width": 200,
+      "height": 354,
+      "fileSize": 9448,
+      "sha256": "b29a9f9cd477fe905fcfab7d8888c90c72e8690b5346de05c572670da7634e9c"
+    }
+  ]
+}

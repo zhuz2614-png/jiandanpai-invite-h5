@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#087fd8">
+  <meta name="description" content="简单拍自媒体AI创作工具，新用户注册领取3天VIP与1500积分。">
+  <title>简单拍｜自媒体AI创作神器</title>
+  <link rel="preload" as="image" href="./assets/hero/hero-v10-full-720.webp" imagesrcset="./assets/hero/hero-v10-full-720.webp 720w, ./assets/hero/hero-v10-full-1080.webp 1080w" imagesizes="(max-width: 720px) 100vw, 720px" fetchpriority="high">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body class="show-feature-showcase show-shoot-template-showcase show-ai-drama-showcase show-full-result-images">
+  <main class="page-shell" id="mainContent">
+    <section class="hero-signup" aria-labelledby="heroTitle signupTitle">
+      <h1 class="sr-only" id="heroTitle">简单拍，自媒体AI创作神器</h1>
+      <div class="hero-media" id="heroMedia">
+        <picture class="hero-poster">
+          <source type="image/webp" srcset="./assets/hero/hero-v10-full-720.webp 720w, ./assets/hero/hero-v10-full-1080.webp 1080w" sizes="(max-width: 720px) 100vw, 720px">
+          <img src="./assets/hero/hero-v10-full-1080.webp" width="1080" height="1920" alt="简单拍自媒体AI创作神器，小拍从手机投影中出现，周围环绕多个内容平台图标" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+
+      <div class="signup-section" id="signup">
+        <div class="signup-card">
+        <div class="signup-heading">
+          <h2 id="signupTitle"><span>新人注册领福利</span><strong><b>3天VIP</b><i>+</i><b>1500积分</b></strong></h2>
+        </div>
+
+        <form id="signupForm" novalidate>
+          <div class="form-field" id="phoneField">
+            <div class="input-shell">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.2"></rect><path d="M10 18h4"></path></svg>
+              <input id="phoneInput" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="11" placeholder="请输入11位手机号" aria-label="手机号码" aria-describedby="phoneError">
+              <button class="clear-input" id="clearPhone" type="button" aria-label="清空手机号码" hidden>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"></path></svg>
+              </button>
+            </div>
+            <p class="field-error" id="phoneError" role="alert"></p>
+          </div>
+
+          <div class="progressive-fields" id="progressiveFields" aria-hidden="true">
+            <div class="progressive-fields-inner">
+              <div class="form-field" id="codeField">
+                <div class="input-shell code-shell">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="M7 10h2M11 10h2M15 10h2M7 14h7"></path></svg>
+                  <input id="codeInput" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="请输入6位验证码" aria-label="短信验证码" aria-describedby="codeError" tabindex="-1">
+                  <button class="code-button" id="codeButton" type="button" tabindex="-1">获取验证码</button>
+                </div>
+                <p class="field-error" id="codeError" role="alert"></p>
+              </div>
+
+              <div class="agreement-row" id="agreementRow">
+                <input id="agreementInput" type="checkbox" tabindex="-1">
+                <label class="checkbox-ui" for="agreementInput" aria-label="同意用户协议和隐私政策"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.2 8.2 3 3 6.5-6.5"></path></svg></label>
+                <span><label for="agreementInput">我已阅读并同意</label><a href="#" data-policy="用户协议">《用户协议》</a>和<a href="#" data-policy="隐私政策">《隐私政策》</a></span>
+              </div>
+              <p class="agreement-error" id="agreementError" role="alert"></p>
+            </div>
+          </div>
+
+          <button class="form-submit-proxy sr-only" id="submitButton" type="submit">
+            <span class="button-label">确认注册并领取</span>
+            <span class="button-spinner" aria-hidden="true"></span>
+          </button>
+        </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits section-pad" aria-labelledby="benefitTitle">
+      <div class="section-heading numbered-heading">
+        <span class="section-index" aria-hidden="true">01</span>
+        <div><h2 id="benefitTitle">两重新人好礼</h2><p>注册成功后自动发放至账户</p></div>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card vip-card">
+          <div class="benefit-topline"><span>VIP</span><small>会员特权</small></div>
+          <div class="benefit-number"><b data-vip-days>3</b><span>天</span></div>
+          <p>体验拍同款、一键剪辑、AI提词器等核心能力</p>
+        </article>
+        <span class="plus-badge" aria-hidden="true">+</span>
+        <article class="benefit-card points-card">
+          <div class="benefit-topline"><span>POINTS</span><small>创作积分</small></div>
+          <div class="benefit-number"><b data-points>1500</b><span>积分</span></div>
+          <p>可用于AI短剧、图文等内容生成能力</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="workflow-section section-pad" aria-labelledby="workflowTitle">
+      <div class="section-heading numbered-heading">
+        <span class="section-index" aria-hidden="true">02</span>
+        <div><h2 id="workflowTitle">六大创作能力</h2><p>一个 App，覆盖内容创作全流程</p></div>
+      </div>
+      <ol class="workflow-list" aria-label="六大创作能力">
+        <li><span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"></circle><path d="M5.5 20a6.5 6.5 0 0 1 13 0M4 5h3M17 5h3"></path></svg></span><strong>账号定位</strong><small>找到内容方向</small></li>
+        <li><span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h5M8 16h7"></path></svg></span><strong>内容创作</strong><small>快速生成脚本</small></li>
+        <li><span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m10 9 5 3-5 3zM7 3v2M17 3v2"></path></svg></span><strong>AI短剧</strong><small>一键生成剧情</small></li>
+        <li><span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"></rect><circle cx="9" cy="9" r="1.5"></circle><path d="m6.5 17 4-4 2.5 2.5 2-2 2.5 3.5"></path></svg></span><strong>图文生成</strong><small>批量生成笔记</small></li>
+        <li><span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8l1 3h3v12H4V7h3z"></path><circle cx="12" cy="13" r="4"></circle><path d="m15 2 1 2M18 4l2-1"></path></svg></span><strong>拍同款</strong><small>复刻热门视频</small></li>
+        <li><span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 17h16M8 4v6M16 14v6"></path><circle cx="8" cy="13" r="3"></circle><circle cx="16" cy="11" r="3"></circle></svg></span><strong>一键剪辑</strong><small>快速完成成片</small></li>
+      </ol>
+      <div id="featureDetails" hidden></div>
+
+      <!-- AI短剧试排：删除 body 上的 show-ai-drama-showcase 即可立即隐藏 -->
+      <section class="ai-drama-showcase" aria-labelledby="aiDramaTitle">
+        <h3 id="aiDramaTitle">一句话，生成一部短剧</h3>
+        <div class="ai-drama-scenes" aria-label="同一部AI短剧的四个连续剧情画面">
+          <figure><img src="./assets/ai-drama/scene-01.webp" width="600" height="1230" loading="lazy" decoding="async" alt="AI短剧第一集剧情画面"></figure>
+          <figure><img src="./assets/ai-drama/scene-02.webp" width="600" height="1230" loading="lazy" decoding="async" alt="AI短剧第二集剧情画面"></figure>
+          <figure><img src="./assets/ai-drama/scene-03.webp" width="600" height="1230" loading="lazy" decoding="async" alt="AI短剧第三集剧情画面"></figure>
+          <figure><img src="./assets/ai-drama/scene-04.webp" width="600" height="1230" loading="lazy" decoding="async" alt="AI短剧第四集剧情画面"></figure>
+        </div>
+        <p class="showcase-summary"><i aria-hidden="true"></i>从剧本到分镜、配音、成片，一站式生成完整短剧</p>
+      </section>
+
+      <!-- 图文成果试排：删除 body 上的 show-feature-showcase 即可立即隐藏 -->
+      <section class="feature-showcase" aria-labelledby="featureShowcaseTitle">
+        <div class="feature-showcase-copy">
+          <h3 id="featureShowcaseTitle">多种场景，生成适配图文</h3>
+        </div>
+        <div class="feature-showcase-grid" aria-label="小红书图文、活动海报、生日贺卡和个人名片四种图文场景">
+          <figure class="feature-showcase-card feature-showcase-card--xiaohongshu">
+            <img src="./assets/feature-showcase/xiaohongshu-post.webp" width="640" height="854" loading="lazy" decoding="async" alt="A型和B型赶路模式对比的小红书图文">
+            <figcaption><b>小红书图文</b><span>种草分享</span></figcaption>
+          </figure>
+          <figure class="feature-showcase-card feature-showcase-card--poster">
+            <img src="./assets/feature-showcase/event-poster.webp" width="640" height="854" loading="lazy" decoding="async" alt="健康打卡活动宣传海报">
+            <figcaption><b>活动海报</b><span>活动宣传</span></figcaption>
+          </figure>
+          <figure class="feature-showcase-card feature-showcase-card--birthday">
+            <img src="./assets/feature-showcase/birthday-card.webp" width="640" height="854" loading="lazy" decoding="async" alt="金色生日快乐祝福贺卡">
+            <figcaption><b>生日贺卡</b><span>节日祝福</span></figcaption>
+          </figure>
+          <figure class="feature-showcase-card feature-showcase-card--profile">
+            <img src="./assets/feature-showcase/personal-profile.webp" width="640" height="854" loading="lazy" decoding="async" alt="保险经纪人职业个人名片">
+            <figcaption><b>个人名片</b><span>专业展示</span></figcaption>
+          </figure>
+        </div>
+        <p class="showcase-summary"><i aria-hidden="true"></i>从文案到配图、排版，一次生成完整成品</p>
+      </section>
+
+      <!-- 拍同款模板试排：删除 body 上的 show-shoot-template-showcase 即可立即隐藏 -->
+      <section class="shoot-template-showcase" aria-labelledby="shootTemplateTitle">
+        <h3 id="shootTemplateTitle">热门模板，选一个直接拍</h3>
+        <div class="shoot-template-grid">
+          <figure class="shoot-template-card">
+            <img src="./assets/shoot-template/hot-topic.webp" width="600" height="1220" loading="lazy" decoding="async" alt="热点解读拍同款模板">
+            <figcaption>热点解读</figcaption>
+          </figure>
+          <figure class="shoot-template-card">
+            <img src="./assets/shoot-template/product-plan.webp" width="600" height="1220" loading="lazy" decoding="async" alt="产品方案拍同款模板">
+            <figcaption>产品方案</figcaption>
+          </figure>
+          <figure class="shoot-template-card">
+            <img src="./assets/shoot-template/idea-quote.webp" width="600" height="1220" loading="lazy" decoding="async" alt="理念金句拍同款模板">
+            <figcaption>理念金句</figcaption>
+          </figure>
+          <figure class="shoot-template-card">
+            <img src="./assets/shoot-template/insurance.webp" width="600" height="1220" loading="lazy" decoding="async" alt="保险知识拍同款模板">
+            <figcaption>保险知识</figcaption>
+          </figure>
+        </div>
+        <p class="showcase-summary"><i aria-hidden="true"></i>从模板到口播、字幕、剪辑，一键复刻热门内容</p>
+      </section>
+    </section>
+
+    <section class="results-section section-pad" id="results" aria-labelledby="resultsTitle">
+      <div class="section-heading numbered-heading light-heading">
+        <span class="section-index" aria-hidden="true">03</span>
+        <div><h2 id="resultsTitle">已有成果</h2></div>
+      </div>
+
+      <!-- 完整成果图列表：以后新增图片时，复制 figure 并替换图片路径即可 -->
+      <div class="full-result-list" aria-label="完整成果图片">
+        <figure class="full-result-item">
+          <img src="./assets/results/creator-achievements-source.png" width="1391" height="745" loading="lazy" decoding="async" alt="2025年度视频号优秀创作者完整成果图">
+          <figcaption>已帮助10W+用户斩获百亿+流量</figcaption>
+        </figure>
+        <figure class="full-result-item">
+          <img src="./assets/results/honor-showcase.webp" width="1100" height="1837" loading="lazy" decoding="async" alt="简单拍算法备案及保险科技行业荣誉展示">
+        </figure>
+      </div>
+
+      <div class="results-loading" id="resultsLoading" role="status">
+        <span></span>
+        <p>正在加载成果素材</p>
+      </div>
+      <div class="results-empty" id="resultsEmpty" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"></rect><path d="m7 15 3-3 2.5 2.5L15 12l3 3M8 9h.01"></path></svg>
+        <strong>成果素材待补充</strong>
+        <p>替换同名源图并运行处理脚本后，此区域会自动生成画廊。</p>
+      </div>
+      <div class="results-content" id="resultsContent" hidden>
+        <div class="result-track" id="resultTrack" tabindex="0" aria-label="创作者成果卡片"></div>
+        <div class="result-controls">
+          <button class="result-nav" id="resultPrev" type="button" aria-label="查看上一张成果">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+          </button>
+          <div class="result-progress"><span id="resultIndex">1</span><i></i><span id="resultTotal">16</span></div>
+          <button class="result-nav" id="resultNext" type="button" aria-label="查看下一张成果">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+          </button>
+        </div>
+        <button class="wall-button" id="openWallButton" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+          查看完整成绩墙
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <button class="sticky-cta" id="stickyCta" type="button" aria-hidden="true" tabindex="-1">
+    <span>立即注册领好礼</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="image-dialog" id="wallDialog" aria-labelledby="wallDialogTitle">
+    <div class="dialog-head">
+      <div><span>完整成绩墙</span><h2 id="wallDialogTitle">2025年度视频号优秀创作者</h2></div>
+      <button id="closeWallButton" type="button" aria-label="关闭完整成绩墙">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+      </button>
+    </div>
+    <div class="dialog-image-wrap">
+      <img id="wallImage" loading="lazy" decoding="async" alt="2025年度视频号优秀创作者完整成绩墙">
+    </div>
+    <p>可双指缩放或横向查看原图细节</p>
+  </dialog>
+</body>
+</html>
